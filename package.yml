@@ -1,5 +1,5 @@
 package: community.lazycat.app.ielts-listening-trainer
-version: 1.0.0
+version: 1.0.1
 name: IELTS Listening Trainer
 description: "IELTS 听力训练：119 篇题库管理、每日练习记录、正确率统计"
 min_os_version: 1.5.0
